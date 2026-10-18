@@ -41,8 +41,10 @@ done; unset _f
 true
 
 # Google Cloud SDK (brew cask)
-source /opt/homebrew/share/google-cloud-sdk/path.zsh.inc
-source /opt/homebrew/share/google-cloud-sdk/completion.zsh.inc
+if [[ -r /opt/homebrew/share/google-cloud-sdk/path.zsh.inc ]]; then
+  source /opt/homebrew/share/google-cloud-sdk/path.zsh.inc
+  source /opt/homebrew/share/google-cloud-sdk/completion.zsh.inc
+fi
 export PATH=$PATH:$HOME/.maestro/bin
 
 # LCU CLI
